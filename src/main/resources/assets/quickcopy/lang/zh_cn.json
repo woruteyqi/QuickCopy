@@ -1,0 +1,7 @@
+{
+  "key.quickcopy.copy": "打开或关闭复制物品ID功能",
+  "tootip.quickcopy.item": "§7按下[Alt]来复制物品ID",
+  "message.quickcopy.1": "§7[快捷复制] 复制物品ID功能已启动",
+  "message.quickcopy.2": "§7[快捷复制] 复制物品ID功能已关闭",
+  "message.quickcopy.3": "§7[快捷复制] 已复制:"
+}
