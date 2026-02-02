@@ -11,7 +11,6 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
 import net.minecraftforge.client.event.RegisterKeyMappingsEvent;
 import net.minecraftforge.common.MinecraftForge;
-import net.minecraftforge.event.AddReloadListenerEvent;
 import net.minecraftforge.event.entity.player.ItemTooltipEvent;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
@@ -78,33 +77,8 @@ public class Quickcopy {
         }
     }
 
-    // static Path filePath =
-    // FMLPaths.GAMEDIR.get().resolve("config").resolve("quickcopy2.txt");
     @Mod.EventBusSubscriber(Dist.CLIENT)
     public static class ClientModEvents {
-        @SubscribeEvent
-        public static void AtReload(AddReloadListenerEvent event) {
-            // try (BufferedWriter writer = new BufferedWriter(new
-            // FileWriter(filePath.toString()))) {
-            //
-            //// for (Item item : ForgeRegistries.ITEMS)
-            //// {
-            //// ResourceLocation key = ForgeRegistries.ITEMS.getKey(item);
-            //// if (key.toString().contains("ingot")) {
-            //// //ScammersurviveMod.LOGGER.info("Writing block info to file: " +
-            // entry.getKey() + ":" + entry.getValue());
-            //// writer.write(key + "," + I18n.get(item.getDescriptionId()));
-            //// writer.newLine();
-            //// Quickcopy.LOGGER.info("Writing ingot item info to file: " +
-            // ForgeRegistries.ITEMS.getKey(item) + ":" +
-            // I18n.get(item.getDescriptionId()));
-            ////
-            //// }
-            //// }
-            // } catch (IOException e) {
-            // e.printStackTrace();
-            // }
-        }
 
         @SubscribeEvent
         public static void renderTooltip(ItemTooltipEvent event) {
@@ -140,10 +114,5 @@ public class Quickcopy {
                 }
             }
         }
-
-        // @SubscribeEvent
-        // public static void onClientSetup(FMLClientSetupEvent event) {
-        // LOGGER.info("MINECRAFT NAME >> {}");
-        // }
     }
 }
