@@ -40,6 +40,12 @@ jobs:
           java-version: '17'
           cache: 'gradle'
 
+      - name: Make Gradle wrapper executable
+        run: chmod +x gradlew
+
+      - name: Verify gradlew permissions
+        run: ls -l gradlew
+
       - name: Build with Gradle
         run: ./gradlew --no-daemon build
 
