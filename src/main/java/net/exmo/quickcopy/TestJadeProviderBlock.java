@@ -18,7 +18,7 @@ public enum TestJadeProviderBlock implements IBlockComponentProvider {
 
     @Override
     public ResourceLocation getUid() {
-        return JadeSupport.element_id2;
+        return JadeSupport.blockProviderId;
     }
 
     @Override

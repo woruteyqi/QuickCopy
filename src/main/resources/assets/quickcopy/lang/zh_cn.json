@@ -3,5 +3,7 @@
   "tootip.quickcopy.item": "§7按下[Alt]来复制物品ID",
   "message.quickcopy.1": "§7[快捷复制] 复制物品ID功能已启动",
   "message.quickcopy.2": "§7[快捷复制] 复制物品ID功能已关闭",
-  "message.quickcopy.3": "§7[快捷复制] 已复制:"
+  "message.quickcopy.3": "§7[快捷复制] 已复制:",
+  "config.jade.plugin_quickcopy.block": "复制方块ID",
+  "config.jade.plugin_quickcopy.entity": "复制实体ID"
 }

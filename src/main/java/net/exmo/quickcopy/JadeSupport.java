@@ -12,17 +12,16 @@ import static net.exmo.quickcopy.Quickcopy.MODID;
 
 @WailaPlugin
 public class JadeSupport implements IWailaPlugin {
-    public static final ResourceLocation element_id = new ResourceLocation(MODID, "test");
-    public static final ResourceLocation element_id2 = new ResourceLocation(MODID, "test_2");
+    public static final ResourceLocation entityProviderId = new ResourceLocation(MODID, "entity");
+    public static final ResourceLocation blockProviderId = new ResourceLocation(MODID, "block");
     @Override
     public void register(IWailaCommonRegistration registration) {
         //TODO register data providers
     }
 
-
     @Override
     public void registerClient(IWailaClientRegistration registration) {
-        registration.registerEntityComponent(TestJadeProvider.INSTANCE, LivingEntity.class);
-        registration.registerBlockComponent(TestJadeProviderBlock.INSTANCE, Block.class);
+        registration.registerEntityComponent(JadeEntityProvider.INSTANCE, LivingEntity.class);
+        registration.registerBlockComponent(JadeBlockProvider.INSTANCE, Block.class);
     }
 }

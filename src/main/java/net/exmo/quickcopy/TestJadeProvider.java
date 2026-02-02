@@ -37,6 +37,6 @@ public enum TestJadeProvider implements IEntityComponentProvider {
     }
     @Override
     public ResourceLocation getUid() {
-        return JadeSupport.element_id;
+        return JadeSupport.entityProviderId;
     }
 }
