@@ -86,6 +86,14 @@ minecraft {
         client {
             // Comma-separated list of namespaces to load gametests from. Empty = all namespaces.
             property 'forge.enabledGameTestNamespaces', mod_id
+
+            /*
+            修复类似问题
+            [mixin/]: Mixing XxxMixin from jade.mixins.json into Xxx
+            [mixin/]: jade.mixins.json:XxxMixin: Class version 61 required is higher than the class version supported by the current version of Mixin (JAVA_16 supports class version 60)
+            */
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
         }
 
         server {
@@ -117,10 +125,15 @@ repositories {
     maven { // CurseForge
         url "https://www.cursemaven.com"
     }
+    maven { 
+        url = "https://api.modrinth.com/maven" 
+    }
 }
 
 dependencies {
-    implementation fg.deobf("curse.maven:jade-324717:6271651")
+    // jade_version example: 11.13.1+forge
+    // Visit https://modrinth.com/mod/jade/versions?l=forge to get the latest version
+    implementation fg.deobf("maven.modrinth:jade:${project.jade_version}")
 
     implementation fg.deobf("curse.maven:slashblade-resharped-1022428:6298272")
     // Specify the version of Minecraft to use.

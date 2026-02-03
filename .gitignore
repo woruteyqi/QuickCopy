@@ -1,6 +1,7 @@
 /.gradle/
 /build/
 /.vscode/
+/.idea/
 /bin/
 /run/
 /run-data/
